@@ -1,0 +1,18 @@
+name: 'Flagwatch'
+description: 'CI-first guardrail for detecting and reporting feature flag risks automatically on every pull request'
+branding:
+  icon: 'flag'
+  color: 'purple'
+inputs:
+  config:
+    description: 'Path to configuration file'
+    required: false
+    default: ''
+  ignore:
+    description: 'Ignore patterns (space-separated)'
+    required: false
+    default: ''
+runs:
+  using: 'node20'
+  main: 'index.js'
+

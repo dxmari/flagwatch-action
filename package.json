@@ -1,0 +1,13 @@
+{
+  "name": "flagwatch-action",
+  "version": "1.0.0",
+  "description": "GitHub Action wrapper for Flagwatch",
+  "main": "index.js",
+  "dependencies": {
+    "@actions/core": "^1.10.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
